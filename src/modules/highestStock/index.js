@@ -1,0 +1,1 @@
+export { default as highestStockRouter } from "./highestStock.controller.js";

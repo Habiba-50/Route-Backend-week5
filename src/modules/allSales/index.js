@@ -1,0 +1,1 @@
+export { default as allSalesRouter } from "./allSales.controller.js";

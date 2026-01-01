@@ -1,0 +1,1 @@
+export { default as totalSoldRouter } from "./totalSold.controller.js";

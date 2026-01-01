@@ -1,0 +1,1 @@
+export { default as searchSuppliersRouter } from "./searchSuppliers.controller.js";
